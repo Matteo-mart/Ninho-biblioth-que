@@ -1,0 +1,72 @@
+
+/* Titres */
+h1 {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 2em;
+}
+
+h1 a {
+    text-decoration: none;
+    color: #222;
+    transition: color 0.3s ease;
+}
+
+h1 a:hover {
+    color: #0078ff;
+}
+
+/* h2 */
+h2 {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 1.5em;
+}
+
+h2 a {
+    text-decoration: none;
+    color: #222;
+    transition: color 0.3s ease;
+}
+
+h2 a:hover {
+    color: #0078ff;
+}
+
+h1 a {
+    text-decoration: none;
+    color: #222;
+    transition: color 0.3s ease;
+}
+
+h1 a:hover {
+    color: #0078ff;
+}
+
+
+/* Images */
+img {
+    display: block;
+    max-width: 250px;
+    margin: 10px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Listes */
+ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+    margin: 10px 0 30px;
+}
+
+ul li {
+    display: inline-block;
+    background: #fff;
+    margin: 5px;
+    padding: 8px 15px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}

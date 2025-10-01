@@ -1,0 +1,20 @@
+
+/* Images */
+img {
+    display: block;
+    max-width: 250px;
+    margin-right: 10px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    margin: auto;
+}
+
+/*form*/
+form {
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #000000;
+    border-radius: 8px;
+    background-color: #fffefe;
+}
