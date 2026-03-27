@@ -1,6 +1,3 @@
-Celui-ci est parfait pour illustrer tes compétences en Intégration Web (Frontend) de base. C'est le genre de projet typique de début de première année de BTS SIO, où l'on apprend à structurer du contenu et à gérer le design avec du CSS pur (sans framework).
-
-Voici une proposition de README pour ta Ninho-bibliothèque :
 🎵 Ninho-bibliothèque (Projet Intégration Web)
 ## Présentation du projet
 
